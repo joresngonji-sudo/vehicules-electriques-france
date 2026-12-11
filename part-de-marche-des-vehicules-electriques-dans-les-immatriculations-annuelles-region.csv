@@ -1,0 +1,743 @@
+date_mesure,geocode_region,libelle_region,carburant,type_vehicule,numerateur,denominateur,valeur
+2024-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,VUL,3418.0,49764.0,6.868418937384455
+2023-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,TCP_BUS,3.0,43.0,6.976744186046512
+2022-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,TCP_BUS,14.0,168.0,8.333333333333334
+2020-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,AUTRES,109.0,9876.0,1.1036857027136493
+2019-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,TCP_CAR,13.0,1327.0,0.9796533534287868
+2024-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,TCP_CAR,0.0,24.0,0.0
+2022-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,DEUX-ROUES MOTORISES,429.0,3627.0,11.827956989247312
+2020-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,DEUX-ROUES MOTORISES,225.0,4129.0,5.449261322354081
+2023-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,AUTRES,1154.0,9401.0,12.275289862780555
+2022-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,PL,0.0,118.0,0.0
+2024-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,PL,1.0,319.0,0.31347962382445144
+2020-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,VP,10307.0,132359.0,7.787154632476825
+2024-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,TCP_BUS,0.0,2.0,0.0
+2024-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,DEUX-ROUES MOTORISES,885.0,2042.0,43.339862879529875
+2023-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,TCP_BUS,17.0,84.0,20.238095238095237
+2021-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,TCP_BUS,4.0,121.0,3.3057851239669422
+2019-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,VUL,1.0,395.0,0.25316455696202533
+2021-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,VUL,455.0,25400.0,1.7913385826771653
+2021-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,DEUX-ROUES MOTORISES,1192.0,17296.0,6.891766882516189
+2022-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,PL,1.0,1772.0,0.056433408577878104
+2020-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,PL,3.0,4109.0,0.07301046483329277
+2019-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,TCP_CAR,0.0,76.0,0.0
+2023-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,TCP_CAR,0.0,278.0,0.0
+2022-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,VP,91.0,5340.0,1.7041198501872659
+2022-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,VUL,1401.0,32767.0,4.275643177587207
+2020-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,DEUX-ROUES MOTORISES,584.0,17726.0,3.2945955094211894
+2024-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,TCP_BUS,10.0,45.0,22.22222222222222
+2022-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,TCP_CAR,0.0,370.0,0.0
+2019-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,VP,4913.0,167118.0,2.93983891621489
+2019-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,TCP_CAR,0.0,506.0,0.0
+2019-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,AUTRES,49.0,15202.0,0.32232600973556114
+2023-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,VP,54010.0,361916.0,14.923352380110302
+2024-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,DEUX-ROUES MOTORISES,864.0,12244.0,7.056517477948383
+2019-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,AUTRES,74.0,20923.0,0.35367777087415764
+2023-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,PL,22.0,3419.0,0.6434630008774496
+2023-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,PL,0.0,128.0,0.0
+2024-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,AUTRES,13.0,346.0,3.7572254335260116
+2023-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,VUL,1321.0,23198.0,5.694456418656781
+2024-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,DEUX-ROUES MOTORISES,10468.0,48553.0,21.559944802586863
+2024-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,DEUX-ROUES MOTORISES,541.0,11525.0,4.6941431670282
+2020-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,AUTRES,452.0,8762.0,5.158639580004565
+2022-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,DEUX-ROUES MOTORISES,1462.0,15590.0,9.377806286080821
+2023-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,AUTRES,7.0,487.0,1.4373716632443532
+2021-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,TCP_CAR,0.0,21.0,0.0
+2021-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,PL,28.0,4803.0,0.582968977722257
+2019-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,PL,2.0,6912.0,0.028935185185185185
+2021-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,AUTRES,0.0,268.0,0.0
+2023-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,TCP_CAR,13.0,631.0,2.0602218700475436
+2023-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,VUL,93.0,2658.0,3.4988713318284423
+2023-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,VUL,683.0,13608.0,5.019106407995297
+2019-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,PL,0.0,3783.0,0.0
+2020-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,VP,5879.0,79232.0,7.41998182552504
+2023-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,VP,15671.0,84502.0,18.545123192350477
+2024-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,DEUX-ROUES MOTORISES,484.0,1776.0,27.25225225225225
+2020-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,DEUX-ROUES MOTORISES,355.0,10238.0,3.467474116038289
+2024-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,PL,26.0,3067.0,0.8477339419628301
+2023-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,VUL,2078.0,34587.0,6.0080377020267735
+2024-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,VP,2572.0,28753.0,8.945153549194867
+2019-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,AUTRES,72.0,11127.0,0.6470746832030196
+2019-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,VP,3370.0,188303.0,1.7896687785112293
+2021-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,DEUX-ROUES MOTORISES,291.0,4232.0,6.876181474480151
+2020-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,VUL,29.0,2126.0,1.3640639698965193
+2023-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,VP,838.0,14864.0,5.63778256189451
+2020-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,DEUX-ROUES MOTORISES,1532.0,38361.0,3.993639373321863
+2024-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,TCP_BUS,42.0,147.0,28.571428571428573
+2021-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,VUL,48.0,6108.0,0.7858546168958742
+2024-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,VP,837.0,13954.0,5.998280063064354
+2019-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,DEUX-ROUES MOTORISES,451.0,11712.0,3.8507513661202184
+2022-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,TCP_CAR,1.0,114.0,0.8771929824561403
+2024-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,PL,4.0,1868.0,0.21413276231263384
+2019-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,PL,1.0,4114.0,0.024307243558580455
+2023-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,VUL,2231.0,31468.0,7.089741960086437
+2022-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,AUTRES,0.0,353.0,0.0
+2023-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,TCP_CAR,0.0,306.0,0.0
+2019-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,TCP_CAR,0.0,33.0,0.0
+2024-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,TCP_BUS,0.0,9.0,0.0
+2021-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,TCP_CAR,6.0,377.0,1.5915119363395225
+2020-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,AUTRES,694.0,11217.0,6.187037532317019
+2021-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,TCP_CAR,0.0,596.0,0.0
+2021-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,TCP_BUS,16.0,28.0,57.142857142857146
+2019-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,AUTRES,0.0,243.0,0.0
+2020-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,VP,1144.0,20938.0,5.463750119400133
+2019-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,VUL,19.0,5860.0,0.3242320819112628
+2019-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,DEUX-ROUES MOTORISES,99.0,1102.0,8.98366606170599
+2021-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,VUL,385.0,15314.0,2.5140394410343476
+2023-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,PL,121.0,6172.0,1.9604666234607906
+2022-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,VP,11533.0,93512.0,12.333176490717769
+2024-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,PL,13.0,3213.0,0.4046062869592281
+2021-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,VP,124.0,5518.0,2.247191011235955
+2021-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,TCP_BUS,57.0,258.0,22.093023255813954
+2021-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,VP,7541.0,69413.0,10.86395920072609
+2020-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,AUTRES,0.0,257.0,0.0
+2019-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,AUTRES,35.0,8358.0,0.4187604690117253
+2021-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,PL,0.0,3106.0,0.0
+2019-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,TCP_CAR,0.0,31.0,0.0
+2021-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,VP,19514.0,133613.0,14.604866292950536
+2022-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,DEUX-ROUES MOTORISES,16659.0,56587.0,29.43962394189478
+2021-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,TCP_BUS,331.0,910.0,36.37362637362637
+2020-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,AUTRES,434.0,20972.0,2.069425901201602
+2020-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,TCP_CAR,0.0,349.0,0.0
+2024-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,TCP_CAR,0.0,351.0,0.0
+2020-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,TCP_CAR,0.0,157.0,0.0
+2022-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,VUL,0.0,423.0,0.0
+2020-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,VUL,340.0,23715.0,1.4336917562724014
+2022-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,TCP_BUS,34.0,71.0,47.88732394366197
+2024-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,VP,13858.0,103645.0,13.370640165951084
+2022-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,TCP_BUS,6.0,14.0,42.857142857142854
+2022-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,DEUX-ROUES MOTORISES,984.0,12273.0,8.01759960889758
+2021-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,PL,0.0,93.0,0.0
+2020-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,VP,9151.0,128744.0,7.107904057664824
+2021-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,VUL,463.0,24592.0,1.882726089785296
+2021-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,AUTRES,208.0,9238.0,2.2515696038103488
+2023-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,VP,25528.0,128343.0,19.89044981027403
+2020-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,TCP_BUS,0.0,14.0,0.0
+2024-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,TCP_CAR,19.0,329.0,5.775075987841945
+2019-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,DEUX-ROUES MOTORISES,11.0,1426.0,0.7713884992987378
+2019-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,VP,5541.0,248306.0,2.2315207848380627
+2023-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,DEUX-ROUES MOTORISES,579.0,8555.0,6.767971946230275
+2024-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,AUTRES,1229.0,15471.0,7.943895029409863
+2021-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,VUL,1008.0,34744.0,2.901220354593599
+2020-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,PL,11.0,1344.0,0.8184523809523809
+2020-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,TCP_BUS,6.0,86.0,6.976744186046512
+2019-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,DEUX-ROUES MOTORISES,72.0,3275.0,2.198473282442748
+2020-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,VP,0.0,1692.0,0.0
+2019-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,VP,3199.0,172941.0,1.8497637922759784
+2019-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,VUL,240.0,17426.0,1.3772523814989097
+2020-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,PL,0.0,1741.0,0.0
+2023-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,TCP_BUS,0.0,8.0,0.0
+2023-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,VP,28108.0,141035.0,19.929804658418124
+2020-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,VUL,758.0,31085.0,2.438475148785588
+2020-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,VUL,1131.0,53259.0,2.123584746240072
+2024-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,PL,107.0,6433.0,1.6632986165086274
+2024-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,PL,17.0,5080.0,0.3346456692913386
+2022-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,DEUX-ROUES MOTORISES,3903.0,40158.0,9.719109517406245
+2022-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,VUL,1301.0,28493.0,4.566033762678552
+2022-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,VUL,68.0,2831.0,2.4019780996114446
+2022-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,TCP_CAR,0.0,43.0,0.0
+2024-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,AUTRES,1179.0,14113.0,8.353999858286686
+2024-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,VP,24842.0,147905.0,16.795916297623474
+2023-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,TCP_CAR,0.0,186.0,0.0
+2019-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,DEUX-ROUES MOTORISES,1260.0,28807.0,4.373936890339154
+2022-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,PL,5.0,3140.0,0.1592356687898089
+2024-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,DEUX-ROUES MOTORISES,3006.0,43086.0,6.976744186046512
+2022-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,TCP_CAR,0.0,189.0,0.0
+2019-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,PL,0.0,105.0,0.0
+2022-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,VP,19382.0,123522.0,15.691131944107122
+2019-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,VP,2981.0,319500.0,0.9330203442879499
+2021-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,VUL,643.0,29266.0,2.197088771953803
+2021-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,VUL,688.0,43017.0,1.5993676918427597
+2023-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,PL,4.0,2036.0,0.19646365422396855
+2021-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,TCP_BUS,66.0,231.0,28.571428571428573
+2022-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,PL,0.0,75.0,0.0
+2022-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,AUTRES,0.0,288.0,0.0
+2022-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,DEUX-ROUES MOTORISES,21.0,1662.0,1.263537906137184
+2020-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,PL,0.0,55.0,0.0
+2020-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,VUL,731.0,33445.0,2.1856779787711167
+2020-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,VP,5398.0,71847.0,7.513187746182861
+2021-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,TCP_CAR,0.0,173.0,0.0
+2024-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,TCP_CAR,14.0,721.0,1.941747572815534
+2020-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,PL,1.0,4625.0,0.021621621621621623
+2020-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,AUTRES,255.0,16908.0,1.5081618168914124
+2023-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,PL,215.0,5358.0,4.012691302724897
+2019-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,VUL,375.0,25088.0,1.4947385204081634
+2022-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,PL,14.0,3508.0,0.3990877993158495
+2019-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,DEUX-ROUES MOTORISES,15.0,846.0,1.7730496453900708
+2020-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,TCP_BUS,5.0,140.0,3.5714285714285716
+2023-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,DEUX-ROUES MOTORISES,2845.0,35937.0,7.916631883574032
+2021-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,DEUX-ROUES MOTORISES,1715.0,32032.0,5.354020979020979
+2020-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,AUTRES,0.0,27.0,0.0
+2024-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,TCP_CAR,0.0,23.0,0.0
+2022-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,PL,4.0,2274.0,0.1759014951627089
+2023-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,TCP_BUS,0.0,4.0,0.0
+2023-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,AUTRES,4.0,319.0,1.2539184952978057
+2021-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,AUTRES,818.0,10715.0,7.634157722818479
+2023-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,VUL,2875.0,29604.0,9.711525469531145
+2020-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,TCP_BUS,25.0,82.0,30.48780487804878
+2020-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,TCP_CAR,0.0,258.0,0.0
+2020-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,VP,1047.0,24661.0,4.245569928226755
+2020-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,PL,1.0,126.0,0.7936507936507936
+2021-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,DEUX-ROUES MOTORISES,942.0,19011.0,4.955026037557204
+2023-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,AUTRES,2.0,286.0,0.6993006993006993
+2022-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,TCP_BUS,4.0,104.0,3.8461538461538463
+2023-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,VP,179.0,5464.0,3.275988286969253
+2021-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,AUTRES,401.0,18001.0,2.2276540192211542
+2023-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,VUL,137.0,3226.0,4.246745195288283
+2021-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,VP,27725.0,314633.0,8.811853810630163
+2022-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,TCP_CAR,0.0,73.0,0.0
+2019-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,VP,20.0,5458.0,0.36643459142543056
+2024-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,VUL,18.0,1491.0,1.2072434607645874
+2023-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,DEUX-ROUES MOTORISES,2894.0,41948.0,6.8990178316010295
+2021-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,PL,6.0,3864.0,0.15527950310559005
+2023-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,VP,13885.0,72733.0,19.090371633233882
+2019-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,VP,124.0,17474.0,0.7096257296554882
+2021-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,AUTRES,0.0,42.0,0.0
+2021-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,VP,8059.0,78336.0,10.287734885620916
+2020-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,TCP_CAR,0.0,11.0,0.0
+2019-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,TCP_BUS,2.0,83.0,2.4096385542168677
+2023-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,VUL,4562.0,52220.0,8.736116430486403
+2022-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,VP,18142.0,136153.0,13.324715577328446
+2024-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,VP,10036.0,60155.0,16.683567450752225
+2023-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,DEUX-ROUES MOTORISES,939.0,16881.0,5.562466678514306
+2019-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,AUTRES,62.0,21753.0,0.2850181584149313
+2020-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,PL,0.0,4131.0,0.0
+2019-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,VP,1759.0,90613.0,1.9412225618840564
+2022-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,PL,77.0,4679.0,1.645650780081214
+2020-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,DEUX-ROUES MOTORISES,1310.0,29365.0,4.461093138089562
+2020-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,TCP_CAR,0.0,113.0,0.0
+2022-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,DEUX-ROUES MOTORISES,3468.0,35368.0,9.805473874688984
+2024-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,AUTRES,606.0,10964.0,5.527179861364465
+2023-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,AUTRES,437.0,11041.0,3.957974821121275
+2022-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,AUTRES,291.0,13786.0,2.110837081096765
+2023-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,TCP_BUS,67.0,115.0,58.26086956521739
+2023-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,AUTRES,0.0,49.0,0.0
+2023-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,AUTRES,1112.0,10828.0,10.269671222755818
+2022-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,AUTRES,259.0,11131.0,2.3268349654119125
+2021-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,VP,14721.0,131319.0,11.210106686770384
+2019-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,VP,3909.0,170030.0,2.299006057754514
+2023-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,AUTRES,808.0,14488.0,5.5770292655991165
+2020-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,VUL,316.0,14626.0,2.1605360317243267
+2020-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,VP,9014.0,209043.0,4.312031495912324
+2019-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,DEUX-ROUES MOTORISES,683.0,11974.0,5.704025388341407
+2021-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,TCP_BUS,17.0,62.0,27.419354838709676
+2022-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,TCP_CAR,0.0,207.0,0.0
+2021-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,PL,1.0,3077.0,0.032499187520311994
+2020-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,DEUX-ROUES MOTORISES,61.0,2754.0,2.214960058097313
+2021-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,TCP_BUS,38.0,85.0,44.705882352941174
+2019-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,AUTRES,50.0,13255.0,0.37721614485099964
+2021-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,TCP_BUS,11.0,53.0,20.754716981132077
+2023-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,PL,50.0,4097.0,1.22040517451794
+2023-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,TCP_BUS,18.0,146.0,12.32876712328767
+2023-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,TCP_CAR,0.0,297.0,0.0
+2019-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,PL,0.0,62.0,0.0
+2019-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,VP,2111.0,98317.0,2.147136303996257
+2021-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,TCP_CAR,0.0,339.0,0.0
+2022-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,VP,67.0,2003.0,3.344982526210684
+2024-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,TCP_CAR,2.0,337.0,0.5934718100890207
+2022-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,TCP_BUS,0.0,8.0,0.0
+2021-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,TCP_BUS,9.0,73.0,12.32876712328767
+2019-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,TCP_BUS,25.0,99.0,25.252525252525253
+2023-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,PL,35.0,4283.0,0.8171842166705581
+2022-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,AUTRES,36.0,1137.0,3.1662269129287597
+2024-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,TCP_BUS,48.0,164.0,29.26829268292683
+2020-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,TCP_CAR,2.0,1142.0,0.17513134851138354
+2023-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,DEUX-ROUES MOTORISES,176.0,3139.0,5.606881172347881
+2019-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,PL,2.0,4377.0,0.045693397304089556
+2023-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,DEUX-ROUES MOTORISES,2602.0,5436.0,47.86607799852833
+2019-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,PL,0.0,2337.0,0.0
+2023-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,VUL,955.0,12951.0,7.373947957686665
+2020-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,TCP_BUS,3.0,88.0,3.409090909090909
+2021-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,TCP_CAR,0.0,321.0,0.0
+2022-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,TCP_CAR,0.0,37.0,0.0
+2024-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,AUTRES,1410.0,10954.0,12.872010224575497
+2023-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,TCP_CAR,1.0,26.0,3.8461538461538463
+2022-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,DEUX-ROUES MOTORISES,168.0,3192.0,5.2631578947368425
+2024-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,TCP_BUS,28.0,76.0,36.8421052631579
+2022-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,VUL,71.0,2602.0,2.7286702536510377
+2021-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,TCP_BUS,53.0,151.0,35.09933774834437
+2021-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,VP,2276.0,29737.0,7.653764670276087
+2023-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,TCP_CAR,0.0,20.0,0.0
+2021-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,TCP_CAR,0.0,27.0,0.0
+2019-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,VP,5.0,1821.0,0.2745744096650192
+2019-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,VUL,452.0,47904.0,0.9435537742150969
+2020-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,TCP_BUS,0.0,33.0,0.0
+2022-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,DEUX-ROUES MOTORISES,1612.0,19833.0,8.127867695255382
+2021-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,VUL,1209.0,37317.0,3.2398102741377923
+2023-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,VP,25663.0,154121.0,16.651202626507743
+2021-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,TCP_BUS,10.0,81.0,12.345679012345679
+2020-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,AUTRES,133.0,12500.0,1.064
+2019-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,VP,173.0,34803.0,0.4970835847484412
+2020-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,VP,14864.0,190362.0,7.808281064498167
+2024-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,PL,0.0,109.0,0.0
+2019-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,DEUX-ROUES MOTORISES,354.0,3651.0,9.695973705834017
+2023-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,TCP_BUS,11.0,16.0,68.75
+2024-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,VP,9401.0,51753.0,18.165130523834367
+2019-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,VUL,1050.0,62355.0,1.6839066634592255
+2021-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,VP,555.0,13297.0,4.173873806121682
+2021-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,VUL,40.0,2754.0,1.4524328249818446
+2022-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,AUTRES,470.0,16860.0,2.7876631079478056
+2021-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,VP,479.0,13293.0,3.603400285864741
+2022-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,VUL,1436.0,27207.0,5.278053442128864
+2020-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,VUL,35.0,4880.0,0.7172131147540983
+2021-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,DEUX-ROUES MOTORISES,22.0,1189.0,1.8502943650126156
+2020-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,DEUX-ROUES MOTORISES,434.0,11570.0,3.7510803802938635
+2019-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,VP,1262.0,84356.0,1.4960405898809805
+2023-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,DEUX-ROUES MOTORISES,1003.0,13035.0,7.694668200997315
+2024-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,DEUX-ROUES MOTORISES,968.0,22201.0,4.360163956578533
+2024-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,PL,113.0,6722.0,1.6810473073490033
+2021-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,PL,0.0,120.0,0.0
+2023-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,TCP_CAR,6.0,366.0,1.639344262295082
+2022-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,TCP_BUS,214.0,565.0,37.876106194690266
+2023-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,TCP_CAR,3.0,815.0,0.36809815950920244
+2021-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,PL,4.0,169.0,2.366863905325444
+2023-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,TCP_BUS,222.0,614.0,36.156351791530945
+2020-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,TCP_CAR,0.0,222.0,0.0
+2021-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,AUTRES,0.0,316.0,0.0
+2019-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,TCP_CAR,0.0,277.0,0.0
+2021-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,TCP_BUS,0.0,8.0,0.0
+2019-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,DEUX-ROUES MOTORISES,710.0,18819.0,3.7727828258674743
+2024-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,AUTRES,72.0,940.0,7.659574468085107
+2022-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,TCP_BUS,20.0,88.0,22.727272727272727
+2024-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,TCP_CAR,1.0,228.0,0.43859649122807015
+2019-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,PL,10.0,7635.0,0.13097576948264572
+2023-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,TCP_BUS,28.0,85.0,32.94117647058823
+2020-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,DEUX-ROUES MOTORISES,20.0,935.0,2.1390374331550803
+2023-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,VUL,69.0,2454.0,2.8117359413202934
+2024-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,AUTRES,546.0,8917.0,6.123135583716497
+2020-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,AUTRES,108.0,7781.0,1.387996401490811
+2019-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,AUTRES,63.0,8313.0,0.7578491519307109
+2024-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,TCP_BUS,13.0,86.0,15.116279069767442
+2020-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,TCP_CAR,0.0,69.0,0.0
+2020-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,VP,4101.0,63892.0,6.418643961685344
+2019-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,TCP_CAR,0.0,24.0,0.0
+2022-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,TCP_BUS,0.0,2.0,0.0
+2024-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,TCP_BUS,10.0,23.0,43.47826086956522
+2022-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,AUTRES,1.0,496.0,0.20161290322580644
+2024-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,DEUX-ROUES MOTORISES,192.0,3070.0,6.254071661237785
+2020-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,VUL,2471.0,69905.0,3.5347972248050925
+2024-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,AUTRES,43.0,489.0,8.793456032719837
+2023-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,TCP_BUS,26.0,118.0,22.033898305084747
+2022-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,TCP_BUS,196.0,323.0,60.68111455108359
+2019-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,TCP_BUS,0.0,27.0,0.0
+2019-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,PL,0.0,279.0,0.0
+2021-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,VP,8221.0,99050.0,8.299848561332661
+2019-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,TCP_CAR,0.0,69.0,0.0
+2023-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,DEUX-ROUES MOTORISES,2229.0,29191.0,7.635915179336097
+2023-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,DEUX-ROUES MOTORISES,2847.0,3990.0,71.35338345864662
+2024-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,TCP_CAR,0.0,221.0,0.0
+2024-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,VP,627.0,12874.0,4.870281186888302
+2020-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,VP,246.0,11586.0,2.1232522009321597
+2019-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,TCP_CAR,1.0,782.0,0.1278772378516624
+2024-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,AUTRES,1487.0,9217.0,16.133232071172834
+2021-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,VP,2054.0,28610.0,7.17930793428871
+2019-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,AUTRES,52.0,14624.0,0.35557986870897157
+2021-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,PL,14.0,2641.0,0.5301022340022719
+2022-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,VUL,1042.0,34308.0,3.037192491547161
+2023-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,PL,14.0,3911.0,0.3579647149066735
+2023-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,VP,9701.0,54538.0,17.787597638343907
+2022-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,TCP_CAR,0.0,313.0,0.0
+2022-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,AUTRES,1034.0,24058.0,4.2979466289799655
+2020-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,AUTRES,214.0,14593.0,1.4664565202494346
+2024-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,VUL,1026.0,23864.0,4.2993630573248405
+2022-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,PL,0.0,205.0,0.0
+2020-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,DEUX-ROUES MOTORISES,199.0,1579.0,12.60291323622546
+2023-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,VP,27243.0,197692.0,13.78052728486737
+2020-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,TCP_CAR,0.0,367.0,0.0
+2023-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,TCP_CAR,2.0,403.0,0.49627791563275436
+2021-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,PL,2.0,3620.0,0.055248618784530384
+2019-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,DEUX-ROUES MOTORISES,26.0,1986.0,1.309164149043303
+2021-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,TCP_CAR,0.0,306.0,0.0
+2024-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,TCP_CAR,2.0,178.0,1.1235955056179776
+2023-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,AUTRES,26.0,363.0,7.162534435261708
+2021-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,VP,13803.0,125468.0,11.001211464277745
+2022-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,TCP_CAR,59.0,357.0,16.526610644257705
+2019-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,TCP_BUS,14.0,52.0,26.923076923076923
+2023-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,AUTRES,1200.0,21660.0,5.54016620498615
+2022-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,TCP_CAR,0.0,18.0,0.0
+2022-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,DEUX-ROUES MOTORISES,2725.0,29045.0,9.38199345842658
+2020-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,TCP_CAR,0.0,101.0,0.0
+2022-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,VUL,740.0,24429.0,3.029186622456916
+2022-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,DEUX-ROUES MOTORISES,638.0,10573.0,6.034238153787951
+2019-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,VUL,699.0,37756.0,1.8513613730268037
+2023-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,VUL,5.0,563.0,0.8880994671403197
+2022-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,TCP_CAR,0.0,211.0,0.0
+2024-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,PL,48.0,3994.0,1.2018027040560841
+2021-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,VUL,10.0,1572.0,0.6361323155216285
+2022-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,PL,5.0,4372.0,0.11436413540713632
+2021-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,TCP_CAR,0.0,453.0,0.0
+2022-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,PL,9.0,4338.0,0.2074688796680498
+2019-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,AUTRES,2.0,1005.0,0.19900497512437812
+2024-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,VUL,2437.0,29259.0,8.329061143579754
+2021-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,AUTRES,453.0,17692.0,2.560479312683699
+2021-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,AUTRES,290.0,11281.0,2.570694087403599
+2022-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,PL,5.0,3181.0,0.15718327569946558
+2023-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,AUTRES,869.0,17130.0,5.072971395213076
+2019-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,TCP_BUS,41.0,225.0,18.22222222222222
+2021-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,DEUX-ROUES MOTORISES,447.0,9066.0,4.930509596293845
+2022-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,AUTRES,709.0,22274.0,3.1830834156415553
+2024-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,TCP_CAR,4.0,397.0,1.0075566750629723
+2023-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,TCP_BUS,32.0,166.0,19.27710843373494
+2020-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,AUTRES,154.0,12545.0,1.2275807094459945
+2021-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,VUL,1718.0,57268.0,2.9999301529650064
+2020-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,AUTRES,0.0,372.0,0.0
+2022-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,TCP_CAR,0.0,104.0,0.0
+2023-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,TCP_CAR,0.0,272.0,0.0
+2024-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,DEUX-ROUES MOTORISES,806.0,16443.0,4.901781913276166
+2023-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,VP,28906.0,137899.0,20.9617183590889
+2024-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,VUL,2125.0,29858.0,7.117020564002948
+2019-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,TCP_BUS,2.0,38.0,5.2631578947368425
+2020-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,VP,288.0,12774.0,2.2545796148426493
+2022-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,AUTRES,855.0,9853.0,8.677560133969349
+2023-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,PL,0.0,67.0,0.0
+2022-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,AUTRES,747.0,11242.0,6.644725137875823
+2019-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,VUL,32.0,3526.0,0.9075439591605219
+2019-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,TCP_BUS,26.0,144.0,18.055555555555557
+2019-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,AUTRES,1.0,228.0,0.43859649122807015
+2021-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,DEUX-ROUES MOTORISES,12821.0,64524.0,19.870125844646953
+2022-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,VUL,525.0,11329.0,4.634124812428281
+2020-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,AUTRES,297.0,20340.0,1.4601769911504425
+2024-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,TCP_BUS,41.0,64.0,64.0625
+2021-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,VUL,733.0,31293.0,2.3423768894001853
+2020-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,TCP_CAR,0.0,80.0,0.0
+2022-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,AUTRES,649.0,15069.0,4.306855133054616
+2019-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,DEUX-ROUES MOTORISES,949.0,27247.0,3.482952251624032
+2019-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,TCP_BUS,6.0,50.0,12.0
+2022-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,PL,5.0,1423.0,0.35137034434293746
+2023-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,VUL,161.0,5410.0,2.975970425138632
+2019-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,PL,3.0,3197.0,0.09383797309978105
+2021-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,AUTRES,221.0,14762.0,1.4970871155669963
+2023-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,DEUX-ROUES MOTORISES,2201.0,29014.0,7.58599296891156
+2020-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,PL,3.0,6202.0,0.04837149306675266
+2021-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,VP,13898.0,209659.0,6.628859242865796
+2023-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,PL,19.0,4864.0,0.390625
+2019-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,TCP_CAR,0.0,164.0,0.0
+2021-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,DEUX-ROUES MOTORISES,31.0,1485.0,2.0875420875420874
+2021-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,PL,4.0,5552.0,0.07204610951008646
+2022-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,VP,25223.0,178578.0,14.124360223543773
+2022-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,TCP_BUS,1.0,93.0,1.075268817204301
+2020-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,VP,19097.0,310440.0,6.151591289782244
+2021-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,AUTRES,58.0,1458.0,3.978052126200274
+2023-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,AUTRES,962.0,15825.0,6.078988941548183
+2024-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,DEUX-ROUES MOTORISES,2438.0,6426.0,37.93962029256147
+2022-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,PL,0.0,99.0,0.0
+2022-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,VP,619.0,13581.0,4.557838156247699
+2021-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,DEUX-ROUES MOTORISES,580.0,12582.0,4.609759974566842
+2019-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,PL,0.0,6863.0,0.0
+2024-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,VP,132.0,5115.0,2.5806451612903225
+2024-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,AUTRES,775.0,13284.0,5.8340861186389645
+2021-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,TCP_BUS,0.0,3.0,0.0
+2022-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,DEUX-ROUES MOTORISES,3343.0,6422.0,52.05543444409841
+2020-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,VUL,441.0,38327.0,1.1506248858507058
+2022-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,TCP_BUS,16.0,76.0,21.05263157894737
+2024-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,TCP_BUS,0.0,24.0,0.0
+2019-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,TCP_BUS,0.0,3.0,0.0
+2022-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,VP,10162.0,63085.0,16.108425140683206
+2024-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,TCP_BUS,363.0,930.0,39.03225806451613
+2021-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,DEUX-ROUES MOTORISES,246.0,3566.0,6.898485698261357
+2021-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,TCP_CAR,0.0,92.0,0.0
+2021-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,TCP_CAR,1.0,938.0,0.10660980810234541
+2022-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,VUL,514.0,12765.0,4.026635330983157
+2024-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,TCP_CAR,0.0,176.0,0.0
+2019-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,TCP_CAR,3.0,312.0,0.9615384615384616
+2023-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,TCP_CAR,0.0,24.0,0.0
+2024-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,VP,23986.0,124346.0,19.28972383510527
+2023-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,VUL,8822.0,69332.0,12.724283159291526
+2020-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,AUTRES,1.0,291.0,0.3436426116838488
+2023-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,AUTRES,405.0,8950.0,4.5251396648044695
+2023-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,DEUX-ROUES MOTORISES,1226.0,15145.0,8.095080884780456
+2024-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,VP,27683.0,135104.0,20.49014092846992
+2020-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,VP,6111.0,94117.0,6.492982139252208
+2019-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,TCP_BUS,0.0,18.0,0.0
+2023-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,PL,39.0,2795.0,1.3953488372093024
+2023-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,VUL,23.0,1515.0,1.518151815181518
+2021-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,VP,5175.0,52063.0,9.939880529358662
+2022-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,AUTRES,427.0,14318.0,2.982260092191647
+2024-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,TCP_CAR,0.0,376.0,0.0
+2024-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,VP,13624.0,70109.0,19.43259781197849
+2022-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,PL,0.0,57.0,0.0
+2020-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,TCP_BUS,82.0,782.0,10.485933503836318
+2021-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,DEUX-ROUES MOTORISES,1978.0,41441.0,4.773050843367679
+2022-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,PL,7.0,3901.0,0.1794411689310433
+2023-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,TCP_CAR,0.0,85.0,0.0
+2022-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,VP,18328.0,184088.0,9.956107948372518
+2022-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,VP,7219.0,55352.0,13.041985836103484
+2022-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,VP,18066.0,114195.0,15.820307368974124
+2020-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,PL,0.0,2906.0,0.0
+2019-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,AUTRES,25.0,12175.0,0.2053388090349076
+2024-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,VP,37032.0,198627.0,18.64399099820266
+2019-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,DEUX-ROUES MOTORISES,1311.0,39117.0,3.3514840095099316
+2024-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,PL,0.0,87.0,0.0
+2024-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,PL,0.0,112.0,0.0
+2023-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,PL,14.0,1535.0,0.9120521172638436
+2019-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,DEUX-ROUES MOTORISES,605.0,14977.0,4.039527275155238
+2022-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,VUL,80.0,5208.0,1.5360983102918586
+2023-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,DEUX-ROUES MOTORISES,44.0,1445.0,3.0449826989619377
+2024-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,TCP_BUS,24.0,97.0,24.742268041237114
+2021-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,VUL,35.0,3202.0,1.0930668332292317
+2020-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,PL,0.0,2952.0,0.0
+2021-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,VP,20680.0,190990.0,10.827792030996386
+2021-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,PL,0.0,290.0,0.0
+2023-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,DEUX-ROUES MOTORISES,1554.0,2624.0,59.22256097560975
+2023-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,DEUX-ROUES MOTORISES,542.0,10561.0,5.132089764226873
+2021-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,TCP_CAR,1.0,597.0,0.16750418760469013
+2024-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,AUTRES,0.0,41.0,0.0
+2023-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,VUL,1534.0,26768.0,5.730723251643754
+2022-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,TCP_BUS,7.0,83.0,8.433734939759036
+2023-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,PL,92.0,6964.0,1.321079839172889
+2019-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,TCP_CAR,0.0,519.0,0.0
+2021-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,DEUX-ROUES MOTORISES,1192.0,20894.0,5.704987077629942
+2023-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,AUTRES,1170.0,18179.0,6.435997579624842
+2021-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,VUL,0.0,463.0,0.0
+2021-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,PL,2.0,4297.0,0.046544100535257156
+2024-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,PL,0.0,50.0,0.0
+2021-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,VP,5681.0,61662.0,9.213129642243198
+2024-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,VUL,117.0,2019.0,5.794947994056463
+2020-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,AUTRES,265.0,13037.0,2.0326762291938327
+2019-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,PL,0.0,5156.0,0.0
+2024-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,AUTRES,1979.0,18392.0,10.760113092648977
+2021-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,TCP_CAR,0.0,37.0,0.0
+2022-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,VUL,53.0,2590.0,2.0463320463320462
+2020-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,PL,7.0,3407.0,0.2054593484003522
+2020-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,DEUX-ROUES MOTORISES,881.0,20651.0,4.266137233063774
+2019-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,TCP_CAR,0.0,153.0,0.0
+2020-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,VUL,470.0,26457.0,1.7764674755263257
+2021-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,VUL,3597.0,71455.0,5.033937443146036
+2021-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,PL,0.0,155.0,0.0
+2020-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,PL,0.0,196.0,0.0
+2019-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,AUTRES,0.0,32.0,0.0
+2021-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,TCP_CAR,1.0,422.0,0.23696682464454977
+2021-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,PL,0.0,73.0,0.0
+2024-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,VUL,1395.0,24882.0,5.606462503014227
+2024-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,AUTRES,1272.0,17424.0,7.300275482093664
+2020-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,DEUX-ROUES MOTORISES,1764.0,35502.0,4.968734155822207
+2020-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,TCP_CAR,3.0,162.0,1.8518518518518519
+2019-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,AUTRES,40.0,18308.0,0.2184837229626393
+2024-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,TCP_CAR,9.0,877.0,1.0262257696693273
+2024-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,VUL,968.0,21444.0,4.514083193434061
+2024-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,TCP_CAR,3.0,82.0,3.658536585365854
+2024-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,DEUX-ROUES MOTORISES,1790.0,26829.0,6.671884900667188
+2024-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,TCP_CAR,0.0,47.0,0.0
+2019-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,TCP_BUS,6.0,143.0,4.195804195804196
+2023-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,TCP_CAR,0.0,26.0,0.0
+2022-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,DEUX-ROUES MOTORISES,1216.0,13249.0,9.178051173673484
+2021-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,DEUX-ROUES MOTORISES,1671.0,29846.0,5.598740199691751
+2022-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,PL,24.0,6645.0,0.3611738148984199
+2023-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,DEUX-ROUES MOTORISES,1220.0,20214.0,6.0354209953497575
+2019-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,VP,95.0,16212.0,0.5859856896126326
+2020-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,TCP_BUS,3.0,33.0,9.090909090909092
+2019-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,TCP_CAR,0.0,430.0,0.0
+2019-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,PL,0.0,151.0,0.0
+2022-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,DEUX-ROUES MOTORISES,1706.0,2869.0,59.46322760543743
+2020-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,VUL,343.0,14848.0,2.3100754310344827
+2021-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,VP,14916.0,148296.0,10.05826185466904
+2019-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,VUL,316.0,29723.0,1.0631497493523534
+2019-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,AUTRES,22.0,10246.0,0.2147179387077884
+2022-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,PL,0.0,243.0,0.0
+2023-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,PL,0.0,289.0,0.0
+2023-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,DEUX-ROUES MOTORISES,11498.0,49293.0,23.32582719655935
+2021-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,AUTRES,582.0,19066.0,3.0525542851148644
+2023-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,TCP_BUS,0.0,8.0,0.0
+2020-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,TCP_CAR,0.0,31.0,0.0
+2019-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,VP,1504.0,71753.0,2.096079606427606
+2021-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,AUTRES,344.0,15074.0,2.282075096192119
+2024-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,TCP_BUS,4.0,38.0,10.526315789473685
+2021-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,PL,2.0,4386.0,0.045599635202918376
+2021-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,AUTRES,556.0,24177.0,2.2997063324647393
+2021-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,TCP_BUS,1.0,3.0,33.333333333333336
+2019-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,PL,5.0,4613.0,0.10838933448948623
+2021-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,TCP_CAR,0.0,68.0,0.0
+2020-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,DEUX-ROUES MOTORISES,708.0,15932.0,4.443886517700226
+2019-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,TCP_CAR,0.0,23.0,0.0
+2023-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,VP,17297.0,119637.0,14.457901819671171
+2021-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,VUL,62.0,2731.0,2.2702306847308678
+2022-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,TCP_BUS,0.0,10.0,0.0
+2020-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,AUTRES,6.0,286.0,2.097902097902098
+2020-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,TCP_CAR,0.0,35.0,0.0
+2019-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,DEUX-ROUES MOTORISES,1304.0,34382.0,3.7926822174393577
+2023-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,PL,0.0,110.0,0.0
+2021-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,VP,13.0,2145.0,0.6060606060606061
+2021-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,AUTRES,634.0,16090.0,3.940335612181479
+2024-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,DEUX-ROUES MOTORISES,530.0,7989.0,6.634121917636751
+2024-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,VP,40.0,1965.0,2.035623409669211
+2020-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,VUL,393.0,23242.0,1.690904397211944
+2022-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,VUL,9.0,1519.0,0.5924950625411455
+2020-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,DEUX-ROUES MOTORISES,188.0,2597.0,7.239122063919908
+2024-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,AUTRES,1607.0,14923.0,10.768612209341285
+2024-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,PL,16.0,4233.0,0.37798251830852825
+2023-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,DEUX-ROUES MOTORISES,818.0,12350.0,6.623481781376518
+2022-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,VUL,942.0,24299.0,3.8767027449689286
+2021-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,AUTRES,0.0,296.0,0.0
+2024-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,DEUX-ROUES MOTORISES,865.0,13795.0,6.27038782167452
+2019-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,TCP_CAR,0.0,205.0,0.0
+2023-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,VP,4812.0,28181.0,17.07533444519357
+2020-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,PL,0.0,89.0,0.0
+2024-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,VUL,8103.0,73533.0,11.019542246338379
+2023-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,PL,4.0,276.0,1.4492753623188406
+2021-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,DEUX-ROUES MOTORISES,904.0,13715.0,6.591323368574553
+2020-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,PL,6.0,5004.0,0.11990407673860912
+2023-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,AUTRES,1578.0,24030.0,6.566791510611735
+2019-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,PL,0.0,1791.0,0.0
+2022-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,VP,33719.0,298669.0,11.289755548784775
+2020-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,TCP_CAR,0.0,344.0,0.0
+2022-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,TCP_CAR,0.0,429.0,0.0
+2020-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,VUL,3.0,1832.0,0.16375545851528384
+2021-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,AUTRES,857.0,25337.0,3.3824051781978923
+2023-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,DEUX-ROUES MOTORISES,1124.0,4548.0,24.7141600703606
+2024-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,TCP_CAR,0.0,393.0,0.0
+2022-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,VP,2808.0,27669.0,10.148541689255124
+2024-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,DEUX-ROUES MOTORISES,1660.0,2759.0,60.16672707502718
+2022-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,TCP_CAR,0.0,214.0,0.0
+2021-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,PL,0.0,1820.0,0.0
+2022-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,AUTRES,564.0,16721.0,3.3730040069373843
+2020-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,TCP_BUS,1.0,21.0,4.761904761904762
+2021-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,DEUX-ROUES MOTORISES,89.0,3357.0,2.6511766458147155
+2020-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,DEUX-ROUES MOTORISES,357.0,8968.0,3.980820695807315
+2022-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,DEUX-ROUES MOTORISES,664.0,8450.0,7.8579881656804735
+2023-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,TCP_CAR,0.0,312.0,0.0
+2024-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,AUTRES,1827.0,21434.0,8.52384062704115
+2020-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,VP,10022.0,148540.0,6.747004173959876
+2024-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,PL,34.0,2877.0,1.1817865832464372
+2022-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,VUL,949.0,22525.0,4.213096559378468
+2022-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,DEUX-ROUES MOTORISES,1667.0,2969.0,56.14685079151229
+2023-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,TCP_BUS,31.0,86.0,36.04651162790697
+2022-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,PL,12.0,5257.0,0.22826707247479552
+2024-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,VUL,2043.0,34498.0,5.922082439561714
+2024-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,VP,28310.0,135231.0,20.934549030917466
+2020-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,VUL,825.0,38372.0,2.1500052121338475
+2024-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,VP,25554.0,194938.0,13.108783305461223
+2021-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,TCP_BUS,0.0,40.0,0.0
+2023-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,VP,3631.0,27522.0,13.19308189811787
+2023-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,VUL,1202.0,21211.0,5.666870963179482
+2023-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,TCP_CAR,0.0,92.0,0.0
+2020-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,PL,5.0,2518.0,0.19857029388403494
+2023-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,VP,37541.0,209920.0,17.883479420731707
+2019-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,VP,1877.0,147292.0,1.27433940743557
+2019-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,VP,518.0,29880.0,1.7336010709504686
+2022-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,TCP_BUS,18.0,61.0,29.508196721311474
+2024-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,DEUX-ROUES MOTORISES,465.0,11130.0,4.177897574123989
+2024-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,VUL,100.0,2844.0,3.5161744022503516
+2024-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,VUL,10.0,416.0,2.4038461538461537
+2023-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,VP,684.0,14201.0,4.816562213928597
+2023-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,AUTRES,576.0,13585.0,4.23997055576003
+2022-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,AUTRES,570.0,19180.0,2.9718456725755997
+2021-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,VUL,893.0,42426.0,2.104841370857493
+2020-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,PL,0.0,258.0,0.0
+2024-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,TCP_CAR,0.0,65.0,0.0
+2023-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,VUL,1975.0,35823.0,5.513217765122966
+2020-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,TCP_BUS,5.0,32.0,15.625
+2024-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,TCP_BUS,14.0,39.0,35.8974358974359
+2023-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,AUTRES,58.0,1108.0,5.234657039711191
+2022-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,VP,10673.0,74752.0,14.277878852739725
+2021-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,DEUX-ROUES MOTORISES,332.0,1416.0,23.44632768361582
+2019-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,PL,0.0,62.0,0.0
+2020-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,DEUX-ROUES MOTORISES,507.0,11898.0,4.261220373171962
+2019-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,TCP_CAR,0.0,50.0,0.0
+2024-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,VP,16308.0,82223.0,19.833866436398576
+2024-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,PL,307.0,6218.0,4.937278867803152
+2020-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,TCP_BUS,24.0,155.0,15.483870967741936
+2019-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,VUL,2430.0,89624.0,2.711327323038472
+2020-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,VUL,29.0,3007.0,0.9644163618224144
+2024-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,AUTRES,2068.0,23425.0,8.828175026680896
+2024-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,AUTRES,5.0,294.0,1.7006802721088434
+2022-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,AUTRES,0.0,377.0,0.0
+2019-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,PL,0.0,254.0,0.0
+2022-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,DEUX-ROUES MOTORISES,1346.0,17325.0,7.7691197691197695
+2024-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,VP,57794.0,363360.0,15.905438132981066
+2020-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,VP,44.0,4616.0,0.9532062391681109
+2021-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,AUTRES,1299.0,12371.0,10.500363753940668
+2023-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,VUL,1482.0,23707.0,6.251318176066141
+2019-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,VUL,480.0,39031.0,1.2297917040301298
+2023-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,TCP_CAR,0.0,56.0,0.0
+2022-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,VUL,731.0,20748.0,3.523231154810102
+2020-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,PL,0.0,77.0,0.0
+2021-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,DEUX-ROUES MOTORISES,431.0,11194.0,3.8502769340718244
+2020-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,DEUX-ROUES MOTORISES,5184.0,64646.0,8.019057636976767
+2022-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,TCP_CAR,0.0,548.0,0.0
+2019-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,VP,10207.0,392682.0,2.599304271649834
+2020-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,DEUX-ROUES MOTORISES,26.0,1969.0,1.3204672422549517
+2020-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,TCP_BUS,0.0,35.0,0.0
+2020-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,VUL,0.0,326.0,0.0
+2022-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,VP,6692.0,47201.0,14.17766572742103
+2019-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,DEUX-ROUES MOTORISES,8298.0,67354.0,12.319980995931942
+2019-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,VUL,659.0,43431.0,1.5173493587529645
+2021-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,PL,6.0,6506.0,0.09222256378727328
+2022-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,TCP_CAR,0.0,24.0,0.0
+2019-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,VUL,8.0,1303.0,0.6139677666922486
+2021-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,AUTRES,1.0,436.0,0.22935779816513763
+2019-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,DEUX-ROUES MOTORISES,298.0,9907.0,3.0079741596850713
+2022-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,VP,699.0,14507.0,4.818363548631695
+2024-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,VUL,839.0,13009.0,6.449381197632408
+2024-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,VUL,2281.0,36108.0,6.317159632214468
+2024-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,DEUX-ROUES MOTORISES,2555.0,35885.0,7.119966559843946
+2024-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,PL,0.0,206.0,0.0
+2023-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,TCP_BUS,19.0,104.0,18.26923076923077
+2022-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,AUTRES,0.0,40.0,0.0
+2019-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,VUL,287.0,16565.0,1.7325686688801691
+2019-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,PL,7.0,5478.0,0.12778386272362177
+2022-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,DEUX-ROUES MOTORISES,2467.0,29319.0,8.414338824652955
+2019-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,VUL,475.0,35517.0,1.3373877298195231
+2023-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,VP,10047.0,62243.0,16.141574152916792
+2024-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,AUTRES,26.0,448.0,5.803571428571429
+2024-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,VUL,1552.0,27922.0,5.558341093044911
+2019-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,AUTRES,0.0,272.0,0.0
+2022-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,AUTRES,236.0,8710.0,2.709529276693456
+2019-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,TCP_BUS,1.0,4.0,25.0
+2024-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,TCP_BUS,0.0,4.0,0.0
+2024-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,TCP_CAR,0.0,13.0,0.0
+2022-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,TCP_CAR,3.0,725.0,0.41379310344827586
+2023-01-01T00:00:00.000,06,Mayotte,Electrique et hydrogène,VP,57.0,2064.0,2.761627906976744
+2019-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,DEUX-ROUES MOTORISES,644.0,17824.0,3.6131059245960504
+2024-01-01T00:00:00.000,75,Nouvelle-Aquitaine,Electrique et hydrogène,PL,36.0,4620.0,0.7792207792207793
+2023-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,PL,29.0,4064.0,0.7135826771653543
+2024-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,TCP_BUS,7.0,39.0,17.94871794871795
+2024-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,VUL,612.0,13302.0,4.600811907983762
+2020-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,TCP_CAR,0.0,36.0,0.0
+2020-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,AUTRES,14.0,1001.0,1.3986013986013985
+2023-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,TCP_BUS,46.0,192.0,23.958333333333332
+2020-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,TCP_CAR,0.0,493.0,0.0
+2022-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,TCP_BUS,6.0,21.0,28.571428571428573
+2021-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,TCP_CAR,0.0,32.0,0.0
+2023-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,AUTRES,1222.0,15283.0,7.995812340509063
+2019-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,AUTRES,0.0,400.0,0.0
+2020-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,PL,2.0,3656.0,0.05470459518599562
+2024-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,VP,2832.0,24737.0,11.448437563164491
+2021-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,DEUX-ROUES MOTORISES,2191.0,37400.0,5.858288770053476
+2024-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,VUL,145.0,2411.0,6.014102032351722
+2019-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,TCP_BUS,27.0,282.0,9.574468085106384
+2023-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,TCP_CAR,0.0,158.0,0.0
+2020-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,VP,3799.0,53997.0,7.035576050521326
+2019-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,TCP_BUS,18.0,233.0,7.725321888412017
+2021-01-01T00:00:00.000,27,Bourgogne-Franche-Comté,Electrique et hydrogène,VUL,425.0,15797.0,2.6903842501740836
+2021-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,TCP_BUS,0.0,104.0,0.0
+2019-01-01T00:00:00.000,28,Normandie,Electrique et hydrogène,AUTRES,59.0,13565.0,0.43494286767416146
+2022-01-01T00:00:00.000,32,Hauts-de-France,Electrique et hydrogène,TCP_CAR,0.0,305.0,0.0
+2019-01-01T00:00:00.000,52,Pays de la Loire,Electrique et hydrogène,VUL,434.0,30039.0,1.4447884416924666
+2022-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,VP,2390.0,19076.0,12.528832040260012
+2024-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,PL,23.0,1522.0,1.5111695137976346
+2022-01-01T00:00:00.000,84,Auvergne-Rhône-Alpes,Electrique et hydrogène,VUL,2399.0,47721.0,5.02713689989732
+2020-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,TCP_BUS,19.0,202.0,9.405940594059405
+2020-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,TCP_BUS,2.0,142.0,1.408450704225352
+2020-01-01T00:00:00.000,94,Corse,Electrique et hydrogène,TCP_BUS,0.0,3.0,0.0
+2019-01-01T00:00:00.000,02,Martinique,Electrique et hydrogène,VUL,4.0,2053.0,0.1948368241597662
+2020-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,AUTRES,200.0,15049.0,1.3289919595986444
+2019-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,TCP_BUS,11.0,29.0,37.93103448275862
+2022-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,VUL,4593.0,58013.0,7.917190974436764
+2021-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,TCP_CAR,0.0,85.0,0.0
+2020-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,DEUX-ROUES MOTORISES,1220.0,27798.0,4.388804949996403
+2020-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,VUL,9.0,1202.0,0.7487520798668885
+2019-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,DEUX-ROUES MOTORISES,257.0,8677.0,2.961853175060505
+2020-01-01T00:00:00.000,44,Grand Est,Electrique et hydrogène,VUL,626.0,30747.0,2.035970989039581
+2023-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,PL,0.0,110.0,0.0
+2019-01-01T00:00:00.000,11,Île-de-France,Electrique et hydrogène,TCP_BUS,84.0,457.0,18.38074398249453
+2024-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,DEUX-ROUES MOTORISES,1972.0,28632.0,6.8873987147247835
+2022-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,TCP_BUS,8.0,39.0,20.512820512820515
+2022-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,VP,21551.0,125663.0,17.14983726315622
+2019-01-01T00:00:00.000,01,Guadeloupe,Electrique et hydrogène,VUL,25.0,2462.0,1.0154346060113728
+2020-01-01T00:00:00.000,93,Provence-Alpes-Côte d'Azur,Electrique et hydrogène,VP,12007.0,132864.0,9.037060452793835
+2021-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,TCP_CAR,0.0,112.0,0.0
+2024-01-01T00:00:00.000,03,Guyane,Electrique et hydrogène,DEUX-ROUES MOTORISES,1710.0,5219.0,32.7648974899406
+2019-01-01T00:00:00.000,53,Bretagne,Electrique et hydrogène,TCP_CAR,0.0,172.0,0.0
+2020-01-01T00:00:00.000,76,Occitanie,Electrique et hydrogène,TCP_CAR,0.0,580.0,0.0
+2024-01-01T00:00:00.000,04,La Réunion,Electrique et hydrogène,VUL,129.0,4833.0,2.6691495965238983
+2021-01-01T00:00:00.000,24,Centre-Val de Loire,Electrique et hydrogène,PL,1.0,1321.0,0.0757002271006813

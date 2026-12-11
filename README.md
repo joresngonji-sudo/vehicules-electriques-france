@@ -61,4 +61,4 @@ La Normandie suit la tendance nationale mais reste en dessous chaque année. L'�
 Python, pandas, matplotlib.
 
 ## Auteur
-Jores MBEUNKE NGONJI, étudiant ingénieur à l'ESIGELEC, en recherche d'alternance en data et IA pour septembre 2027.
+Jean MBEUNKE NGONJI, étudiant ingénieur à l'ESIGELEC, en recherche d'alternance en data et IA pour septembre 2027.
